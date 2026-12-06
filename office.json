@@ -1,0 +1,9 @@
+{
+  "status": "draft",
+  "live": false,
+  "schematic": true,
+  "revenue_actual_inr": 0,
+  "customers": 0,
+  "tasks": [],
+  "note": "No live data in this static draft. Animated employees in the live office reflect REAL tasks; not a claim of human staff. The internal live dashboard is a separate localhost app powered by live Jarvis data; nothing here is fabricated."
+}
